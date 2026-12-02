@@ -386,6 +386,8 @@
 	"CREDITS_TILESETS": "Zestawy płytek",
 	"CREDITS_OWN": "Dodatki Tile Bloom",
 	"CREDITS_OWN_TEXT": "Kampania 1000 poziomów, 68 plansz ogrodowych, sam ogród i codzienny kwiat powstały dla Tile Bloom.",
+	"CREDITS_PRIVACY": "Prywatność",
+	"CREDITS_PRIVACY_TEXT": "Tile Bloom nie zbiera żadnych danych. Gra działa w pełni offline — bez kont, bez analityki, bez reklam. Twoje postępy zostają tylko na Twoim urządzeniu.",
 	"ANNOUNCE_GARDEN_PLANTED": "W twoim ogrodzie wyrosło coś nowego!",
 	"TUT_STEP1_TITLE": "Trzy jednakowe",
 	"TUT_STEP1_DESC": "Dotknij płytki, a spadnie na tackę poniżej. Trzy płytki z tym samym obrazkiem znikają. Wyczyść całą planszę!",

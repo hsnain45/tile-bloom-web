@@ -386,6 +386,8 @@
 	"CREDITS_TILESETS": "Sady dlaždic",
 	"CREDITS_OWN": "Doplňky Tile Bloom",
 	"CREDITS_OWN_TEXT": "Kampaň o 1000 úrovních, 68 zahradních desek, samotná zahrada a denní květina vznikly pro Tile Bloom.",
+	"CREDITS_PRIVACY": "Soukromí",
+	"CREDITS_PRIVACY_TEXT": "Tile Bloom neshromažďuje žádná data. Hra funguje zcela offline — žádné účty, žádná analytika, žádné reklamy. Váš postup zůstává pouze ve vašem zařízení.",
 	"ANNOUNCE_GARDEN_PLANTED": "Ve vaší zahradě vyrostlo něco nového!",
 	"TUT_STEP1_TITLE": "Tři stejné",
 	"TUT_STEP1_DESC": "Klepněte na dlaždici a spadne do zásobníku pod ní. Tři dlaždice se stejným obrázkem zmizí. Vyčistěte celou desku!",

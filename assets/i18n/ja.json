@@ -382,6 +382,8 @@
 	"CREDITS_TILESETS": "タイルセット",
 	"CREDITS_OWN": "Tile Bloom の追加要素",
 	"CREDITS_OWN_TEXT": "1000レベルのキャンペーン、68のガーデンボード、ガーデンそのものと毎日の花は Tile Bloom のために作られました。",
+	"CREDITS_PRIVACY": "プライバシー",
+	"CREDITS_PRIVACY_TEXT": "Tile Bloom はデータを収集しません。ゲームは完全にオフラインで動作します — アカウントなし、分析なし、広告なし。進行状況はあなたのデバイスにのみ保存されます。",
 	"ANNOUNCE_GARDEN_PLANTED": "ガーデンに新しいものが育ちました！",
 	"TUT_STEP1_TITLE": "3つ揃えよう",
 	"TUT_STEP1_DESC": "タイルをタップすると、下のトレイに落ちます。同じ絵のタイルが3つ揃うと消えます。ボードを全部消しましょう！",

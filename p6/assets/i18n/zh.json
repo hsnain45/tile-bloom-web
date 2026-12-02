@@ -382,6 +382,8 @@
 	"CREDITS_TILESETS": "牌面套装",
 	"CREDITS_OWN": "Tile Bloom 新增内容",
 	"CREDITS_OWN_TEXT": "1000 关战役、68 个花园棋盘、花园本身和每日之花都是为 Tile Bloom 创作的。",
+	"CREDITS_PRIVACY": "隐私",
+	"CREDITS_PRIVACY_TEXT": "Tile Bloom 不收集任何数据。游戏完全离线运行——无账号、无分析、无广告。您的进度仅保存在您的设备上。",
 	"ANNOUNCE_GARDEN_PLANTED": "你的花园里长出了新东西！",
 	"TUT_STEP1_TITLE": "三张相同",
 	"TUT_STEP1_DESC": "点一张牌，它会落入下方的托盘。三张图案相同的牌会消除。清空整个棋盘！",

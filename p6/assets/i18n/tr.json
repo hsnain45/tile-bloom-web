@@ -382,6 +382,8 @@
 	"CREDITS_TILESETS": "Taş setleri",
 	"CREDITS_OWN": "Tile Bloom eklemeleri",
 	"CREDITS_OWN_TEXT": "1000 seviyeli sefer, 68 bahçe tahtası, bahçenin kendisi ve günlük çiçek Tile Bloom için yaratıldı.",
+	"CREDITS_PRIVACY": "Gizlilik",
+	"CREDITS_PRIVACY_TEXT": "Tile Bloom veri toplamaz. Oyun tamamen çevrimdışı çalışır — hesap yok, analiz yok, reklam yok. İlerlemeniz yalnızca cihazınızda kalır.",
 	"ANNOUNCE_GARDEN_PLANTED": "Bahçende yeni bir şey büyüdü!",
 	"TUT_STEP1_TITLE": "Üç aynısı",
 	"TUT_STEP1_DESC": "Bir taşa dokun, aşağıdaki tepsiye düşsün. Aynı resimli üç taş kaybolur. Tahtanın tamamını temizle!",

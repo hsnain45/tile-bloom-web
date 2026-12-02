@@ -384,6 +384,8 @@
 	"CREDITS_TILESETS": "Brickuppsättningar",
 	"CREDITS_OWN": "Tile Bloom-tillägg",
 	"CREDITS_OWN_TEXT": "Kampanjen med 1000 nivåer, de 68 trädgårdsbrädena, själva trädgården och den dagliga blomman skapades för Tile Bloom.",
+	"CREDITS_PRIVACY": "Integritet",
+	"CREDITS_PRIVACY_TEXT": "Tile Bloom samlar inte in någon data. Spelet fungerar helt offline — inga konton, ingen analys, inga annonser. Dina framsteg stannar bara på din enhet.",
 	"ANNOUNCE_GARDEN_PLANTED": "Något nytt har växt i din trädgård!",
 	"TUT_STEP1_TITLE": "Tre lika",
 	"TUT_STEP1_DESC": "Tryck på en bricka så faller den ner i brickan nedanför. Tre brickor med samma bild försvinner. Rensa hela brädet!",

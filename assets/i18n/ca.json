@@ -384,6 +384,8 @@
 	"CREDITS_TILESETS": "Conjunts de fitxes",
 	"CREDITS_OWN": "Addicions de Tile Bloom",
 	"CREDITS_OWN_TEXT": "La campanya de 1000 nivells, els 68 taulers de jardí, el jardí mateix i la flor diària es van crear per a Tile Bloom.",
+	"CREDITS_PRIVACY": "Privadesa",
+	"CREDITS_PRIVACY_TEXT": "Tile Bloom no recull cap dada. El joc funciona completament fora de línia: sense comptes, sense analítiques, sense anuncis. El teu progrés es queda només al teu dispositiu.",
 	"ANNOUNCE_GARDEN_PLANTED": "Ha crescut una cosa nova al teu jardí!",
 	"TUT_STEP1_TITLE": "Tres iguals",
 	"TUT_STEP1_DESC": "Toca una fitxa i cau a la safata de sota. Tres fitxes amb la mateixa imatge desapareixen. Neteja tot el tauler!",

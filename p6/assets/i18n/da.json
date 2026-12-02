@@ -383,6 +383,8 @@
 	"CREDITS_TILESETS": "Briksæt",
 	"CREDITS_OWN": "Tile Bloom-tilføjelser",
 	"CREDITS_OWN_TEXT": "Kampagnen med 1000 niveauer, de 68 havebrætter, selve haven og den daglige blomst blev skabt til Tile Bloom.",
+	"CREDITS_PRIVACY": "Privatliv",
+	"CREDITS_PRIVACY_TEXT": "Tile Bloom indsamler ingen data. Spillet fungerer helt offline — ingen konti, ingen analyse, ingen annoncer. Dine fremskridt bliver kun på din enhed.",
 	"ANNOUNCE_GARDEN_PLANTED": "Noget nyt er vokset i din have!",
 	"TUT_STEP1_TITLE": "Tre ens",
 	"TUT_STEP1_DESC": "Tryk på en brik, så falder den ned i bakken nedenfor. Tre brikker med samme billede forsvinder. Ryd hele brættet!",

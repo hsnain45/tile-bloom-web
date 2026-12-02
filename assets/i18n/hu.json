@@ -382,6 +382,8 @@
 	"CREDITS_TILESETS": "Lapkészletek",
 	"CREDITS_OWN": "Tile Bloom-kiegészítések",
 	"CREDITS_OWN_TEXT": "Az 1000 szintes kampány, a 68 kerti tábla, maga a kert és a napi virág a Tile Bloom számára készült.",
+	"CREDITS_PRIVACY": "Adatvédelem",
+	"CREDITS_PRIVACY_TEXT": "A Tile Bloom nem gyűjt adatokat. A játék teljesen offline működik — nincsenek fiókok, elemzések, hirdetések. A haladásod csak az eszközödön marad.",
 	"ANNOUNCE_GARDEN_PLANTED": "Valami új nőtt a kertedben!",
 	"TUT_STEP1_TITLE": "Három egyforma",
 	"TUT_STEP1_DESC": "Koppints egy lapra, és leesik az alatta lévő tálcára. Három azonos képpel rendelkező lap eltűnik. Tisztítsd meg az egész táblát!",

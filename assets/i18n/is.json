@@ -384,6 +384,8 @@
 	"CREDITS_TILESETS": "Flísasett",
 	"CREDITS_OWN": "Tile Bloom viðbætur",
 	"CREDITS_OWN_TEXT": "Herferðin með 1000 borðum, 68 garðborðin, garðurinn sjálfur og daglega blómið voru búin til fyrir Tile Bloom.",
+	"CREDITS_PRIVACY": "Persónuvernd",
+	"CREDITS_PRIVACY_TEXT": "Tile Bloom safnar engum gögnum. Leikurinn virkar alveg án nettengingar — engir reikningar, engin greining, engar auglýsingar. Framvindan þín er aðeins á tækinu þínu.",
 	"ANNOUNCE_GARDEN_PLANTED": "Eitthvað nýtt hefur vaxið í garðinum þínum!",
 	"TUT_STEP1_TITLE": "Þrír eins",
 	"TUT_STEP1_DESC": "Bankaðu á flís og hún fellur í bakkann fyrir neðan. Þrír flísar með sömu mynd hverfa. Hreinsaðu allt borðið!",

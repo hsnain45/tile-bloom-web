@@ -383,6 +383,8 @@
 	"CREDITS_TILESETS": "Brikkesett",
 	"CREDITS_OWN": "Tile Bloom-tillegg",
 	"CREDITS_OWN_TEXT": "Kampanjen med 1000 nivåer, de 68 hagebrettene, selve hagen og den daglige blomsten ble skapt for Tile Bloom.",
+	"CREDITS_PRIVACY": "Personvern",
+	"CREDITS_PRIVACY_TEXT": "Tile Bloom samler ikke inn data. Spillet fungerer helt offline — ingen kontoer, ingen analyse, ingen annonser. Fremgangen din blir bare på enheten din.",
 	"ANNOUNCE_GARDEN_PLANTED": "Noe nytt har vokst i hagen din!",
 	"TUT_STEP1_TITLE": "Tre like",
 	"TUT_STEP1_DESC": "Trykk på en brikke, så faller den ned i brettet nedenfor. Tre brikker med samme bilde forsvinner. Tøm hele brettet!",

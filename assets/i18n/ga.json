@@ -384,6 +384,8 @@
 	"CREDITS_TILESETS": "Tacair tíleanna",
 	"CREDITS_OWN": "Breiseáin Tile Bloom",
 	"CREDITS_OWN_TEXT": "Cruthaíodh an feachtas 1000 leibhéal, na 68 clár gairdín, an gairdín féin agus an bláth laethúil do Tile Bloom.",
+	"CREDITS_PRIVACY": "Príobháideacht",
+	"CREDITS_PRIVACY_TEXT": "Ní bhailíonn Tile Bloom aon sonraí. Oibríonn an cluiche go hiomlán as líne — gan chuntais, gan anailísíocht, gan fógraí. Fanann do dhul chun cinn ar do ghléas amháin.",
 	"ANNOUNCE_GARDEN_PLANTED": "D'fhás rud nua i do ghairdín!",
 	"TUT_STEP1_TITLE": "Trí cinn mar an gcéanna",
 	"TUT_STEP1_DESC": "Tapáil tíl agus titeann sí isteach sa tráidire thíos. Imíonn trí thíl leis an bpictiúr céanna. Glan an clár ar fad!",

@@ -382,6 +382,8 @@
 	"CREDITS_TILESETS": "Mga set ng tile",
 	"CREDITS_OWN": "Mga dagdag ng Tile Bloom",
 	"CREDITS_OWN_TEXT": "Ang kampanyang 1000 antas, ang 68 board ng hardin, ang hardin mismo at ang araw-araw na bulaklak ay ginawa para sa Tile Bloom.",
+	"CREDITS_PRIVACY": "Privacy",
+	"CREDITS_PRIVACY_TEXT": "Hindi nangongolekta ng data ang Tile Bloom. Ganap na offline ang laro — walang account, walang analytics, walang ads. Ang iyong progress ay nananatili lamang sa iyong device.",
 	"ANNOUNCE_GARDEN_PLANTED": "May bagong tumubo sa hardin mo!",
 	"TUT_STEP1_TITLE": "Tatlong magkapareho",
 	"TUT_STEP1_DESC": "I-tap ang tile at mahuhulog ito sa tray sa ibaba. Tatlong tile na may parehong larawan ang mawawala. Linisin ang buong board!",

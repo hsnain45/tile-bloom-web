@@ -384,6 +384,8 @@
 	"CREDITS_TILESETS": "Tile sets",
 	"CREDITS_OWN": "Tile Bloom additions",
 	"CREDITS_OWN_TEXT": "The 1000-level campaign, the 68 garden layouts, the garden itself and the daily flower were created for Tile Bloom.",
+	"CREDITS_PRIVACY": "Privacy",
+	"CREDITS_PRIVACY_TEXT": "Tile Bloom collects no data. The game works fully offline — no accounts, no analytics, no ads. Your progress stays only on your device.",
 	"ANNOUNCE_GARDEN_PLANTED": "Something new grew in your garden!",
 	"TUT_STEP1_TITLE": "Three of a kind",
 	"TUT_STEP1_DESC": "Tap a tile and it drops into the tray below. Three tiles with the same picture clear away. Clear the whole board!",

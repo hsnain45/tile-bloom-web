@@ -384,6 +384,8 @@
 	"CREDITS_TILESETS": "Laattasarjat",
 	"CREDITS_OWN": "Tile Bloom -lisäykset",
 	"CREDITS_OWN_TEXT": "1000 tason kampanja, 68 puutarhalautaa, itse puutarha ja päivän kukka luotiin Tile Bloomia varten.",
+	"CREDITS_PRIVACY": "Yksityisyys",
+	"CREDITS_PRIVACY_TEXT": "Tile Bloom ei kerää tietoja. Peli toimii täysin offline — ei tilejä, ei analytiikkaa, ei mainoksia. Edistymisesi säilyy vain laitteellasi.",
 	"ANNOUNCE_GARDEN_PLANTED": "Puutarhaasi kasvoi jotain uutta!",
 	"TUT_STEP1_TITLE": "Kolme samaa",
 	"TUT_STEP1_DESC": "Napauta laattaa, niin se putoaa alla olevalle tarjottimelle. Kolme saman kuvan laattaa katoaa. Tyhjennä koko lauta!",

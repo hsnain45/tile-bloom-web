@@ -384,6 +384,8 @@
 	"CREDITS_TILESETS": "Stein-Sets",
 	"CREDITS_OWN": "Tile-Bloom-Erweiterungen",
 	"CREDITS_OWN_TEXT": "Die Kampagne mit 1000 Leveln, die 68 Gartenbretter, der Garten selbst und die tägliche Blume wurden für Tile Bloom geschaffen.",
+	"CREDITS_PRIVACY": "Datenschutz",
+	"CREDITS_PRIVACY_TEXT": "Tile Bloom sammelt keine Daten. Das Spiel funktioniert vollständig offline — keine Konten, keine Analyse, keine Werbung. Dein Fortschritt bleibt nur auf deinem Gerät.",
 	"ANNOUNCE_GARDEN_PLANTED": "Etwas Neues ist in deinem Garten gewachsen!",
 	"TUT_STEP1_TITLE": "Drei Gleiche",
 	"TUT_STEP1_DESC": "Tippe einen Stein an, und er fällt in das Fach unten. Drei Steine mit demselben Bild lösen sich auf. Räume das ganze Brett leer!",

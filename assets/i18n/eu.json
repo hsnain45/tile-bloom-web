@@ -384,6 +384,8 @@
 	"CREDITS_TILESETS": "Fitxa multzoak",
 	"CREDITS_OWN": "Tile Bloom gehigarriak",
 	"CREDITS_OWN_TEXT": "1000 mailako kanpaina, 68 lorategi-taulak, lorategia bera eta eguneroko lorea Tile Bloom-entzat sortu ziren.",
+	"CREDITS_PRIVACY": "Pribatutasuna",
+	"CREDITS_PRIVACY_TEXT": "Tile Bloom-ek ez du daturik biltzen. Jokoa guztiz lineaz kanpo dabil — konturik gabe, analitikarik gabe, iragarkirik gabe. Zure aurrerapena zure gailuan bakarrik geratzen da.",
 	"ANNOUNCE_GARDEN_PLANTED": "Zerbait berria hazi da zure lorategian!",
 	"TUT_STEP1_TITLE": "Hiru berdin",
 	"TUT_STEP1_DESC": "Ukipatu fitxa bat eta azpiko erretilura eroriko da. Irudi bera duten hiru fitxa desagertzen dira. Garbitu taula osoa!",
